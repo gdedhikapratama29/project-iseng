@@ -49,3 +49,13 @@ nav .wrapper {
 .logo img {
   height: 45px;
 }
+
+/* header */
+
+header {
+  background-image: url('assets/home.jpg');
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
