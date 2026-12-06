@@ -162,3 +162,19 @@ header {
 #premium-course .wrapper h4 span {
   color: rgb(49, 49, 211);
 }
+
+#premium-course .wrapper p {
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 30% 30% 30%;
+  grid-gap: 50px;
+}
+
+.grid item {
+  border: 1px solid;
+}
